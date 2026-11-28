@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+_site/
+
+# Local tooling, not part of the website
+.claude/
+.impeccable/
+aidlc/
