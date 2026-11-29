@@ -30,6 +30,19 @@ const WORK = [
   ['wJRN8gxyKEY', 'ganpati', 'Peach drape and flower toran']
 ];
 
+// View counts, typed by hand. The Most viewed tab stays hidden while the list is empty.
+// Write counts rounded DOWN with a plus sign, for example '1M+' or '250K+'.
+// Most viewed, highest first: [YouTube video id, views, title, true if it is a Short]
+// Each needs a picture named after its id in assets/work/
+const MOST_VIEWED = [
+  ['kgzFTbFue6A', '5.1M+', 'Balloon arch without a stand', true],
+  ['R27IUMjTu5M', '2.8M+', 'Balloon column without a stand', true],
+  ['AEHA5lkodQU', '1.7M+', 'Foil curtain birthday backdrop', true],
+  ['8LCUg-401pI', '1.4M+', 'Ganpati stand and garland making'],
+  ['J_mWSCS29KI', '1.2M+', 'Floral canopy stand for Ganpati'],
+  ['sYcxuYAKbYw', '1.1M+', 'Cardboard activities for toddlers']
+];
+
 const $ = (id) => document.getElementById(id);
 const gallery = $('gallery');
 const viewer = $('viewer');
@@ -42,9 +55,9 @@ function image(src, alt) {
   return img;
 }
 
-for (const [id, theme, title] of WORK) {
-  const src = `assets/work/${id}.webp`;
+function addCard(id, theme, title, src, views, isShort) {
   const li = document.createElement('li');
+  if (isShort) li.className = 'short';
   li.dataset.theme = theme;
 
   const button = document.createElement('button');
@@ -52,6 +65,11 @@ for (const [id, theme, title] of WORK) {
   const label = document.createElement('span');
   label.textContent = title;
   button.append(image(src, ''), label);
+  if (views) {
+    const badge = document.createElement('b');
+    badge.textContent = `${views} views`;
+    button.append(badge);
+  }
   button.addEventListener('click', () => {
     $('viewer-photo').replaceChildren(image(src, title));
     $('viewer-title').textContent = title;
@@ -60,8 +78,17 @@ for (const [id, theme, title] of WORK) {
   });
 
   li.append(button);
+  // Most viewed cards appear only under their own tab, so nothing shows twice
+  li.hidden = theme === 'popular';
   gallery.append(li);
 }
+
+for (const [id, views, title, isShort] of MOST_VIEWED) {
+  addCard(id, 'popular', title, `assets/work/${id}.webp`, views, isShort);
+}
+for (const [id, theme, title] of WORK) addCard(id, theme, title, `assets/work/${id}.webp`);
+
+document.querySelector('[data-filter="popular"]').hidden = !MOST_VIEWED.length;
 
 // Close the viewer when the dark area around it is clicked
 viewer.addEventListener('click', (e) => { if (e.target === viewer) viewer.close(); });
@@ -70,7 +97,8 @@ const filters = document.querySelectorAll('[data-filter]');
 filters.forEach((button) => button.addEventListener('click', () => {
   const wanted = button.dataset.filter;
   filters.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
-  for (const li of gallery.children) li.hidden = wanted !== 'all' && li.dataset.theme !== wanted;
+  $('more-popular').hidden = wanted !== 'popular';
+  for (const li of gallery.children) li.hidden = wanted === 'all' ? li.dataset.theme === 'popular' : li.dataset.theme !== wanted;
 }));
 
 // Latest uploads: data/latest.json is refreshed by the GitHub Action

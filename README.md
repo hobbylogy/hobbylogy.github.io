@@ -28,6 +28,7 @@ After that, every push to `main` publishes the site again.
 | Text, email, Instagram link | `index.html` (search for `INSTAGRAM`) |
 | Colours | the top of `styles.css` |
 | Gallery pictures and titles | `app.js` and `assets/work/` |
+| Most viewed tab | `MOST_VIEWED` in `app.js` |
 
 Subscriber and video counts in the About section are typed by hand (as of November 2026).
 
