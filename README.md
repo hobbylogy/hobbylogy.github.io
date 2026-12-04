@@ -12,12 +12,12 @@ Open http://localhost:8000
 
 ## Publish on GitHub Pages
 
-The code lives in https://github.com/prajaktapatil691/hobbylogy
+The code lives in https://github.com/hobbylogy/hobbylogy.github.io
 
 1. In the repository: **Settings → Pages → Source → GitHub Actions**.
 2. Open the **Actions** tab, choose **Publish website** and select **Run workflow**.
 
-The site will be at https://prajaktapatil691.github.io/hobbylogy/
+The site will be at https://hobbylogy.github.io/
 
 After that, every push to `main` publishes the site again.
 
