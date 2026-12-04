@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HOBBYLOGY | Decoration and craft by Prajakta</title>
   <meta name="description" content="Ganpati and festival decoration, birthday themes, balloon arches and handmade crafts by Prajakta of HOBBYLOGY.">
-  <meta name="theme-color" content="#5a52e8">
+  <meta name="theme-color" content="#4338d6">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,56 +14,65 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#work">Skip to the work</a>
+  <a class="skip" href="#ganpati">Skip to the work</a>
 
   <header class="top">
     <a class="brand" href="#home"><img src="assets/wordmark.png" alt="HOBBYLOGY home" width="800" height="440"></a>
     <nav aria-label="Main">
-      <a href="#work">My work</a>
+      <a href="#ganpati">Ganpati</a>
+      <a href="#party">Birthdays</a>
+      <a href="#craft">Crafts</a>
       <a href="#latest">Latest</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="hello" href="#contact">Say hello</a>
     </nav>
   </header>
 
   <main id="home">
-    <section class="hero wrap">
-      <div class="hero-text">
-        <h1>Handmade decoration for every celebration</h1>
-        <p>I'm Prajakta. I make Ganpati backdrops, birthday themes, festival décor and crafts from everyday materials, right at home.</p>
-        <div class="actions">
-          <a class="btn" href="#work">See my work</a>
-          <a class="btn btn-line" href="https://www.youtube.com/@HOBBYLOGY" target="_blank" rel="noopener">Visit YouTube</a>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Look what we can make at home</h1>
+        <div class="pins">
+        <div class="pin-wrap" style="--r: -2deg"><div class="pin" style="animation-delay: -2s"><img src="assets/work/clean/lotus-ganpati.jpg" alt="Lotus theme Ganpati decoration"></div></div>
+        <div class="pin-wrap" style="--r: 2deg"><div class="pin" style="animation-delay: -3.5s"><img src="assets/work/clean/unicorn.jpg" alt="Unicorn theme birthday backdrop"></div></div>
+        <div class="pin-wrap" style="--r: -1.5deg"><div class="pin" style="animation-delay: -1s"><img src="assets/work/clean/ring-diya.jpg" alt="Ring diya holder with paper roses"></div></div>
+        <div class="pin-wrap" style="--r: 2.5deg"><div class="pin" style="animation-delay: -4s"><img src="assets/work/clean/peacock.jpg" alt="Peacock theme makhar"></div></div>
         </div>
       </div>
-      <div class="pinboard">
-        <img class="p1" src="assets/hero/ganpati.webp" alt="Lotus theme Ganpati decoration with hanging flower lamps" width="668" height="720">
-        <img class="p2" src="assets/hero/balloon-arch.webp" alt="Unicorn theme birthday backdrop with a balloon arch" width="764" height="684">
-        <img class="p3" src="assets/hero/diya-holders.webp" alt="Ring-shaped Diwali candle holder with paper roses" width="640" height="716">
-        <img class="p4" src="assets/hero/wall-hanging.webp" alt="Air-dry clay wall hanging with a bird and blossoms" width="395" height="440">
+    </section>
+
+    <noscript><p class="wrap">Please turn on JavaScript to see the gallery, or visit <a href="https://www.youtube.com/@HOBBYLOGY">HOBBYLOGY on YouTube</a>.</p></noscript>
+
+    <section id="ganpati" class="chapter ganpati">
+      <div class="deco" aria-hidden="true"><span class="diya"><b style="animation-delay: -0s"></b><i></i></span><span class="diya"><b style="animation-delay: -0.4s"></b><i></i></span><span class="diya"><b style="animation-delay: -0.7s"></b><i></i></span></div>
+      <div class="wrap section">
+        <h2>Ganpati &amp; pooja</h2>
+        <p class="lead">Makhars, mandaps and backdrops for Bappa.</p>
+        <ul class="board" id="board-ganpati"></ul>
+        <button type="button" class="btn show-all" data-board="ganpati" aria-controls="board-ganpati" aria-expanded="false" hidden>Show all</button>
       </div>
     </section>
 
-    <div class="cut" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="30" height="30"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 21 17M8.5 16.2 21 7"/></g></svg>
-    </div>
-
-    <section id="work" class="wrap section">
-      <h2>My work</h2>
-      <p class="lead">Pick a theme, then tap a picture to see it larger.</p>
-      <div class="filters" role="group" aria-label="Filter work by theme">
-        <button type="button" data-filter="all" aria-pressed="true">Everything</button>
-        <button type="button" data-filter="popular" aria-pressed="false" hidden>Most viewed</button>
-        <button type="button" data-filter="ganpati" aria-pressed="false">Ganpati &amp; pooja</button>
-        <button type="button" data-filter="party" aria-pressed="false">Birthday &amp; balloons</button>
-        <button type="button" data-filter="craft" aria-pressed="false">Crafts &amp; home décor</button>
+    <section id="party" class="chapter party">
+      <div class="deco" aria-hidden="true"><span class="balloon" style="background: #ff6b9a; animation-delay: -0s"></span><span class="balloon" style="background: #ffd12b; animation-delay: -1s"></span><span class="balloon" style="background: #4338d6; animation-delay: -2s"></span></div>
+      <div class="wrap section">
+        <h2>Birthdays &amp; balloons</h2>
+        <p class="lead">Theme backdrops, arches and columns.</p>
+        <ul class="board" id="board-party"></ul>
+        <button type="button" class="btn show-all" data-board="party" aria-controls="board-party" aria-expanded="false" hidden>Show all</button>
       </div>
-      <ul id="gallery" class="gallery"></ul>
-      <p id="more-popular" class="more" hidden>And many more! See all <a href="https://www.youtube.com/@HOBBYLOGY/videos" target="_blank" rel="noopener">videos</a> and <a href="https://www.youtube.com/@HOBBYLOGY/shorts" target="_blank" rel="noopener">Shorts</a> on YouTube.</p>
-      <noscript><p>Please turn on JavaScript to see the gallery, or visit <a href="https://www.youtube.com/@HOBBYLOGY">HOBBYLOGY on YouTube</a>.</p></noscript>
     </section>
 
-    <section id="latest" class="band">
+    <section id="craft" class="chapter craft">
+      <div class="deco" aria-hidden="true"><span class="snip"><span>&#9986;&#xfe0e;</span></span></div>
+      <div class="wrap section">
+        <h2>Crafts &amp; home décor</h2>
+        <p class="lead">Clay, paper, pipe cleaners and best out of waste.</p>
+        <ul class="board" id="board-craft"></ul>
+        <button type="button" class="btn show-all" data-board="craft" aria-controls="board-craft" aria-expanded="false" hidden>Show all</button>
+      </div>
+    </section>
+
+    <section id="latest">
       <div class="wrap section">
         <h2>Fresh from my craft table</h2>
         <p class="lead">The newest ideas from the channel. This list updates by itself.</p>
@@ -72,28 +81,31 @@
       </div>
     </section>
 
-    <section id="about" class="wrap section about">
-      <div>
-        <h2>About me</h2>
-        <p>Welcome to Hobbylogy! I am Prajakta, and this is where I share my hobbies: craft, decoration, themes for baby photoshoots, festival decoration, best-out-of-waste craft and much more.</p>
-        <p>I hope you enjoy them. Have a happy crafting, and enjoy your hobbies.</p>
+    <section id="popular" class="popular">
+      <div class="wrap section">
+        <h2>Loved by millions</h2>
+        <ul id="popular-list" class="views"></ul>
+        <p class="more">And many more! See all <a href="https://www.youtube.com/@HOBBYLOGY/videos" target="_blank" rel="noopener">videos</a> and <a href="https://www.youtube.com/@HOBBYLOGY/shorts" target="_blank" rel="noopener">Shorts</a> on YouTube.</p>
       </div>
-      <ul class="facts">
-        <li><strong>36K+</strong> YouTube subscribers</li>
-        <li><strong>460+</strong> videos shared</li>
-        <li><strong>Since 2021</strong> on YouTube</li>
-      </ul>
     </section>
 
     <section id="contact" class="contact">
       <div class="wrap section">
-        <h2>Say hello</h2>
-        <p class="lead">Have a question about a design or an idea to share? Write to me.</p>
+        <h2>Hi, I'm Prajakta</h2>
+        <p>Welcome to Hobbylogy! This is where I share my hobbies: craft, decoration, themes for baby photoshoots, festival decoration, best-out-of-waste craft and much more.</p>
+        <p>I hope you enjoy them. Have a happy crafting, and enjoy your hobbies.</p>
+        <!-- These numbers are typed by hand (as of November 2026) -->
+        <ul class="tags" aria-label="Channel numbers">
+          <li class="tag"><strong>36K+</strong> <span>subscribers</span></li>
+          <li class="tag pink"><strong>460+</strong> <span>videos</span></li>
+          <li class="tag green"><strong>2021</strong> <span>creating since</span></li>
+        </ul>
+        <p>Have a question about a design or an idea to share? Write to me.</p>
         <a class="mail" href="mailto:prajakta.patil691@gmail.com">prajakta.patil691@gmail.com</a>
         <div class="actions">
-          <a class="btn" href="https://www.youtube.com/@HOBBYLOGY" target="_blank" rel="noopener">YouTube</a>
-          <!-- INSTAGRAM: replace this <span> with <a class="btn" href="https://www.instagram.com/YOUR_HANDLE" target="_blank" rel="noopener">Instagram</a> -->
-          <span class="btn btn-soon">Instagram: coming soon</span>
+          <a class="btn" href="https://www.youtube.com/@HOBBYLOGY" target="_blank" rel="noopener">Watch on YouTube</a>
+          <!-- INSTAGRAM -->
+          <a class="btn" href="https://www.instagram.com/hobbylogy_prajakta" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
     </section>

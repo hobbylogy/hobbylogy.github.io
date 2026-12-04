@@ -1,51 +1,62 @@
-// To add work: put a picture in assets/work/ and add one line here.
-// [file name (without .webp), YouTube video id, theme, title]
-// Themes: ganpati, party, craft
-const WORK = [
-  ['vWZSYdJvJZc', 'ganpati', 'Peacock theme makhar from cardboard'],
-  ['VhndluILUew', 'party', 'Rainbow balloon arch with stars'],
-  ['VDTSwrASCfE', 'craft', 'Pipe cleaner lotus diya holders'],
-  ['3AIMxiQLfpQ', 'ganpati', 'Blue rose mandap'],
-  ['dq0H92YVnhQ', 'party', 'Unicorn theme birthday'],
-  ['wi3gp_6k95k', 'craft', 'Paper flower butterfly wall décor'],
-  ['0cl-uNMWapM', 'ganpati', 'Lotus theme decoration'],
-  ['7_1EtF9kKKo', 'party', 'Mermaid theme birthday'],
-  ['2XbwBzQpkDU', 'craft', 'Air-dry clay blossom plaque'],
-  ['auIZDw09hZ8', 'ganpati', 'Pink theme Ganpati décor'],
-  ['GJk1jWKUCso', 'party', 'Building-block theme birthday'],
-  ['BfJ4PtReTuM', 'craft', 'Pipe cleaner lotus asan'],
-  ['t8EXDBkmmGc', 'ganpati', 'Umbrella canopy decoration'],
-  ['zpH52KNCYgU', 'party', 'Blue and silver balloon décor'],
-  ['vZ_NbQfxzFM', 'craft', 'Diwali lotus tea light holder'],
-  ['IGq_05zOyE0', 'ganpati', 'Marigold stand made with PVC pipe'],
-  ['5LYi_S9w3hQ', 'party', 'Balloon flower arch'],
-  ['EG9p0SwIpBU', 'craft', 'Pipe cleaner flower magnets'],
-  ['e00J-S6IsWU', 'ganpati', 'Cardboard and paper backdrop'],
-  ['cVcbAs7GUKY', 'party', 'Balloon columns and arch'],
-  ['Uj40BLV6ous', 'craft', 'Mini lotus from pipe cleaners'],
-  ['CdUob1zFDtg', 'ganpati', 'Marigold and ice stick décor'],
-  ['ByPPQFDFecM', 'party', 'Baby shower balloon arch'],
-  ['ofSyQEmvPbY', 'ganpati', 'Pink and blue backdrop'],
-  ['eKimlJU5Km8', 'ganpati', 'Traditional pink pooja décor'],
-  ['wJRN8gxyKEY', 'ganpati', 'Peach drape and flower toran']
-];
+// To add work: put a picture in assets/work/ and add one line to its theme.
+// [YouTube video id ('' if it has no video), picture in assets/work/, title]
+// The first five of each theme show straight away; the rest appear with "Show all".
+const WORK = {
+  ganpati: [
+    ['0cl-uNMWapM', 'clean/lotus-ganpati.jpg', 'Lotus theme decoration'],
+    ['vWZSYdJvJZc', 'clean/peacock.jpg', 'Peacock theme makhar from cardboard'],
+    ['3AIMxiQLfpQ', 'clean/blue-mandap.jpg', 'Blue rose mandap'],
+    ['t8EXDBkmmGc', 'clean/umbrella.jpg', 'Umbrella canopy decoration'],
+    ['CdUob1zFDtg', 'clean/marigold.jpg', 'Marigold and ice stick décor'],
+    ['J_mWSCS29KI', 'clean/canopy.jpg', 'Floral canopy stand'],
+    ['8LCUg-401pI', 'clean/pvc-stand.jpg', 'Ganpati stand and garland making'],
+    ['ofSyQEmvPbY', 'clean/pink-blue.jpg', 'Pink and blue backdrop'],
+    ['eKimlJU5Km8', 'clean/pink-pooja.jpg', 'Traditional pink pooja décor'],
+    ['wJRN8gxyKEY', 'clean/peach-toran.jpg', 'Peach drape and flower toran'],
+    ['IGq_05zOyE0', 'clean/marigold-stand.jpg', 'Marigold stand made with PVC pipe'],
+    ['auIZDw09hZ8', 'auIZDw09hZ8.webp', 'Pink theme Ganpati décor'],
+    ['e00J-S6IsWU', 'e00J-S6IsWU.webp', 'Cardboard and paper backdrop'],
+  ],
+  party: [
+    ['dq0H92YVnhQ', 'clean/unicorn.jpg', 'Unicorn theme birthday'],
+    ['7_1EtF9kKKo', 'clean/mermaid.jpg', 'Mermaid theme birthday'],
+    ['GJk1jWKUCso', 'clean/blocks.jpg', 'Building-block theme birthday'],
+    ['5LYi_S9w3hQ', 'clean/flower-arch.jpg', 'Balloon flower arch'],
+    ['cVcbAs7GUKY', 'clean/columns.jpg', 'Balloon columns and arch'],
+    ['AEHA5lkodQU', 'clean/foil.jpg', 'Foil curtain backdrop'],
+    ['zpH52KNCYgU', 'clean/blue-silver.jpg', 'Blue and silver balloon décor'],
+    ['VhndluILUew', 'VhndluILUew.webp', 'Rainbow balloon arch with stars'],
+    ['ByPPQFDFecM', 'ByPPQFDFecM.webp', 'Baby shower balloon arch'],
+  ],
+  craft: [
+    ['2XbwBzQpkDU', 'clean/clay.jpg', 'Air-dry clay blossom plaque'],
+    ['', 'clean/ring-diya.jpg', 'Ring diya holder'],
+    ['VDTSwrASCfE', 'clean/lotus-diyas.jpg', 'Pipe cleaner lotus diya holders'],
+    ['BfJ4PtReTuM', 'clean/asan.jpg', 'Pipe cleaner lotus asan'],
+    ['vZ_NbQfxzFM', 'clean/tealight.jpg', 'Diwali lotus tea light holder'],
+    ['sYcxuYAKbYw', 'clean/toddler.jpg', 'Toddler activities'],
+    ['wi3gp_6k95k', 'wi3gp_6k95k.webp', 'Paper flower butterfly wall décor'],
+    ['EG9p0SwIpBU', 'EG9p0SwIpBU.webp', 'Pipe cleaner flower magnets'],
+    ['Uj40BLV6ous', 'Uj40BLV6ous.webp', 'Mini lotus from pipe cleaners'],
+  ],
+};
 
-// View counts, typed by hand. The Most viewed tab stays hidden while the list is empty.
-// Write counts rounded DOWN with a plus sign, for example '1M+' or '250K+'.
-// Most viewed, highest first: [YouTube video id, views, title, true if it is a Short]
-// Each needs a picture named after its id in assets/work/
+// "Loved by millions": view counts typed by hand, rounded DOWN with a plus sign, highest first.
+// [YouTube video id, picture in assets/work/, views, title]
 const MOST_VIEWED = [
-  ['kgzFTbFue6A', '5.1M+', 'Balloon arch without a stand', true],
-  ['R27IUMjTu5M', '2.8M+', 'Balloon column without a stand', true],
-  ['AEHA5lkodQU', '1.7M+', 'Foil curtain birthday backdrop', true],
-  ['8LCUg-401pI', '1.4M+', 'Ganpati stand and garland making'],
-  ['J_mWSCS29KI', '1.2M+', 'Floral canopy stand for Ganpati'],
-  ['sYcxuYAKbYw', '1.1M+', 'Cardboard activities for toddlers']
+  ['kgzFTbFue6A', 'clean/arch-nostand.jpg', '5.1M+', 'Balloon arch without a stand'],
+  ['R27IUMjTu5M', 'clean/column-nostand.jpg', '2.8M+', 'Balloon column without a stand'],
+  ['AEHA5lkodQU', 'clean/foil.jpg', '1.7M+', 'Foil curtain birthday backdrop'],
+  ['8LCUg-401pI', 'clean/pvc-stand.jpg', '1.4M+', 'Ganpati stand and garland making'],
+  ['J_mWSCS29KI', 'clean/canopy.jpg', '1.2M+', 'Floral canopy stand for Ganpati'],
+  ['sYcxuYAKbYw', 'clean/toddler.jpg', '1.1M+', 'Cardboard activities for toddlers'],
 ];
 
+const CHANNEL = 'https://www.youtube.com/@HOBBYLOGY';
+const SHOWN = 5;
 const $ = (id) => document.getElementById(id);
-const gallery = $('gallery');
 const viewer = $('viewer');
+const videoUrl = (id) => (id ? `https://www.youtube.com/watch?v=${id}` : CHANNEL);
 
 function image(src, alt) {
   const img = document.createElement('img');
@@ -55,51 +66,77 @@ function image(src, alt) {
   return img;
 }
 
-function addCard(id, theme, title, src, views, isShort) {
-  const li = document.createElement('li');
-  if (isShort) li.className = 'short';
-  li.dataset.theme = theme;
+function text(tag, value) {
+  const el = document.createElement(tag);
+  el.textContent = value;
+  return el;
+}
 
-  const button = document.createElement('button');
-  button.type = 'button';
-  const label = document.createElement('span');
-  label.textContent = title;
-  button.append(image(src, ''), label);
-  if (views) {
-    const badge = document.createElement('b');
-    badge.textContent = `${views} views`;
-    button.append(badge);
-  }
-  button.addEventListener('click', () => {
-    $('viewer-photo').replaceChildren(image(src, title));
-    $('viewer-title').textContent = title;
-    $('viewer-link').href = `https://www.youtube.com/watch?v=${id}`;
-    viewer.showModal();
+function externalLink(href) {
+  const link = document.createElement('a');
+  link.href = href;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  return link;
+}
+
+for (const [theme, items] of Object.entries(WORK)) {
+  const board = $(`board-${theme}`);
+  items.forEach(([id, picture, title], index) => {
+    const src = `assets/work/${picture}`;
+    const li = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.append(image(src, ''), text('span', title));
+    button.addEventListener('click', () => {
+      $('viewer-photo').replaceChildren(image(src, title));
+      $('viewer-title').textContent = title;
+      $('viewer-link').href = videoUrl(id);
+      $('viewer-link').textContent = id ? "See how it's made" : 'Visit the channel';
+      viewer.showModal();
+    });
+    li.append(button);
+    li.hidden = index >= SHOWN;
+    board.append(li);
   });
 
-  li.append(button);
-  // Most viewed cards appear only under their own tab, so nothing shows twice
-  li.hidden = theme === 'popular';
-  gallery.append(li);
+  const toggle = document.querySelector(`[data-board="${theme}"]`);
+  toggle.hidden = items.length <= SHOWN;
+  toggle.textContent = `Show all ${items.length}`;
+  toggle.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'Show fewer' : `Show all ${items.length}`;
+    [...board.children].forEach((li, index) => { li.hidden = !open && index >= SHOWN; });
+    if (!open) $(theme).scrollIntoView();
+  });
 }
 
-for (const [id, views, title, isShort] of MOST_VIEWED) {
-  addCard(id, 'popular', title, `assets/work/${id}.webp`, views, isShort);
+for (const [id, picture, views, title] of MOST_VIEWED) {
+  const li = document.createElement('li');
+  const link = externalLink(videoUrl(id));
+  link.append(image(`assets/work/${picture}`, ''), text('strong', views), text('span', title));
+  li.append(link);
+  $('popular-list').append(li);
 }
-for (const [id, theme, title] of WORK) addCard(id, theme, title, `assets/work/${id}.webp`);
-
-document.querySelector('[data-filter="popular"]').hidden = !MOST_VIEWED.length;
+$('popular').hidden = !MOST_VIEWED.length;
 
 // Close the viewer when the dark area around it is clicked
 viewer.addEventListener('click', (e) => { if (e.target === viewer) viewer.close(); });
 
-const filters = document.querySelectorAll('[data-filter]');
-filters.forEach((button) => button.addEventListener('click', () => {
-  const wanted = button.dataset.filter;
-  filters.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
-  $('more-popular').hidden = wanted !== 'popular';
-  for (const li of gallery.children) li.hidden = wanted === 'all' ? li.dataset.theme === 'popular' : li.dataset.theme !== wanted;
-}));
+// The top bar stays put, so jumps to a section must stop below it
+new ResizeObserver(([entry]) => {
+  document.documentElement.style.setProperty('--bar', `${entry.target.offsetHeight}px`);
+}).observe(document.querySelector('.top'));
+
+// Shrink the logo label after scrolling. Two different points stop it flickering.
+const bar = document.querySelector('.top');
+const shrinkBar = () => {
+  if (scrollY > 80) bar.classList.add('small');
+  else if (scrollY < 10) bar.classList.remove('small');
+};
+addEventListener('scroll', shrinkBar, { passive: true });
+shrinkBar();
 
 // Latest uploads: data/latest.json is refreshed by the GitHub Action
 async function loadFeed() {
