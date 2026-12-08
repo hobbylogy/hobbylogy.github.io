@@ -12,6 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fly-on');</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#ganpati">Skip to the work</a>
@@ -37,6 +39,7 @@
         <div class="pin-wrap" style="--r: -1.5deg"><div class="pin" style="animation-delay: -1s"><img src="assets/work/clean/ring-diya.jpg" alt="Ring diya holder with paper roses"></div></div>
         <div class="pin-wrap" style="--r: 2.5deg"><div class="pin" style="animation-delay: -4s"><img src="assets/work/clean/peacock.jpg" alt="Peacock theme makhar"></div></div>
         </div>
+        <p class="fly-cue" aria-hidden="true">Scroll to walk in</p>
       </div>
     </section>
 
@@ -113,7 +116,7 @@
 
   <footer><p>© <span id="year">2026</span> HOBBYLOGY. Made with paper, balloons and glue.</p></footer>
 
-  <dialog id="viewer" aria-labelledby="viewer-title">
+  <dialog id="viewer" aria-labelledby="viewer-title" data-lenis-prevent>
     <div id="viewer-photo"></div>
     <div class="viewer-bar">
       <h3 id="viewer-title"></h3>
@@ -123,5 +126,6 @@
   </dialog>
 
   <script src="app.js"></script>
+  <script defer src="scroll3d.js"></script>
 </body>
 </html>
